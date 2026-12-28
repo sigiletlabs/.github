@@ -6,4 +6,6 @@ Tools built and released by [Jeremy Levartovsky](https://github.com/JayOfTheKeyb
 
 - [ai-quota-meter](https://github.com/sigiletlabs/ai-quota-meter): shows your remaining Claude Code quota on the status line, using Anthropic's own numbers, and switches on Codex's built-in quota display. A single static binary with no network access.
 
+- [axi-rs](https://github.com/sigiletlabs/axi-rs): a small Rust library for command-line tools that AI agents run. Output is compact, a mistyped flag stops the tool with an error the agent can act on, and long lists say how much was cut. On [crates.io](https://crates.io/crates/axi-rs).
+
 Issues and pull requests are welcome on each repo.
